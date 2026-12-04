@@ -185,9 +185,9 @@ MVC 웹 버전과 Flutter 앱은 동일한 데이터베이스와 서비스 계�
 
 ### Cloud
 
-- Azure Web App
-- Azure SQL Database
-- Azure Blob Storage
+- Azure Web App - Web Hosting
+- Azure SQL Database - Relational Database
+- Azure Blob Storage - File Storage
 
 ### Map
 
