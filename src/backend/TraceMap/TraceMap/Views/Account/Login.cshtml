@@ -20,7 +20,7 @@
         <span asp-validation-for="Email" class="validation"></span>
 
         <label asp-for="Password"></label>
-        <input asp-for="Password" autocomplete="current-password" placeholder="Pa$$w0rd" />
+        <input asp-for="Password" autocomplete="current-password" placeholder="Password" />
         <span asp-validation-for="Password" class="validation"></span>
 
         <label class="check-line">
@@ -32,8 +32,6 @@
     </form>
 
     <div class="auth-help">
-        <strong>기본 테스트 계정</strong>
-        <p>administrator@tracemap.com / Pa$$w0rd (Microsoft 교육용 패스워드)</p>
         <a asp-controller="Account" asp-action="Register" asp-route-returnUrl="@Model.ReturnUrl">새 계정 만들기</a>
     </div>
 </section>
